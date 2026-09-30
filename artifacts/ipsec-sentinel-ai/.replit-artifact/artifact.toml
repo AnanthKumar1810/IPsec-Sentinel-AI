@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "IPsec Sentinel AI"
+description = "An analyst console for inspecting IPsec VPN traffic, assessing security posture, and reviewing AI-assisted traffic intelligence using realistic demonstration data."
+version = "1.0.0"
+id = "artifacts/ipsec-sentinel-ai"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26124
+
+[services.development]
+run = "pnpm --filter @workspace/ipsec-sentinel-ai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ipsec-sentinel-ai", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ipsec-sentinel-ai/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26124"
+BASE_PATH = "/"

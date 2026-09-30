@@ -1,0 +1,1226 @@
+Design and build a premium, professional frontend for an AI-driven IPsec VPN Protocol Analysis and Security Assessment Platform.
+
+Project name: IPsec Sentinel AI
+
+The application is intended for cybersecurity analysts, network administrators, security researchers, government/defence security teams, and enterprise SOC teams.
+
+The platform analyzes captured PCAP traffic or live network streams from IPsec VPN deployments, automatically identifies protocol characteristics such as IKE version, IPsec operating mode, encryption/authentication algorithms, DH groups, Security Associations, PFS configuration, and predicts the type of traffic inside encrypted ESP packets. It then generates AI-assisted security assessments, risk scores, threat matrices, confidence scores, and technical/executive reports.
+
+IMPORTANT DESIGN DIRECTION
+
+This should look like a serious enterprise cybersecurity product similar to a modern SOC/network-security console.
+
+Do NOT create:
+- a generic SaaS landing page
+- excessive glowing/neon hacker visuals
+- Matrix-style green colors
+- excessive glassmorphism
+- cartoon illustrations
+- large marketing banners
+- oversized cards
+- gradients everywhere
+- excessive animations
+
+The interface should feel:
+- professional
+- intelligent
+- trustworthy
+- technical
+- security-focused
+- modern
+- data dense but easy to understand
+- suitable for demonstration to cybersecurity professionals
+
+Build the frontend first using realistic mock data. Do not implement Supabase or backend functionality yet.
+
+Use React + TypeScript + Tailwind CSS and reusable components. Use Lucide icons. Use Recharts or an equivalent clean chart library for analytics.
+
+VISUAL SYSTEM
+
+Use a sophisticated dark cybersecurity theme.
+
+Main background:
+#07111F
+
+Sidebar:
+#0A1628
+
+Primary surface/cards:
+#101C2E
+
+Secondary surface:
+#142238
+
+Border:
+#21324A
+
+Primary accent:
+#22B8CF
+
+Secondary blue:
+#3B82F6
+
+Success:
+#22C55E
+
+Warning:
+#F59E0B
+
+Critical:
+#EF4444
+
+Purple/AI accent:
+#8B5CF6
+
+Primary text:
+#F1F5F9
+
+Secondary text:
+#94A3B8
+
+Muted text:
+#64748B
+
+Do not use pure black.
+
+Use accent colors strategically. Most of the application should remain navy/slate. Bright colors should indicate status, risk, protocols, AI information, and interactive elements.
+
+TYPOGRAPHY
+
+Use "Inter" as the primary UI font.
+
+Use "JetBrains Mono" only for technical values such as:
+- IP addresses
+- SPI values
+- protocol IDs
+- cipher names
+- packet values
+- timestamps
+- hashes
+
+Typography hierarchy:
+
+Page title:
+30px / 700 weight
+
+Section headings:
+20px / 600
+
+Card titles:
+14–16px / 600
+
+Body text:
+14px / 400
+
+Secondary labels:
+12–13px / 500
+
+Large KPI values:
+28–34px / 700
+
+Technical monospace data:
+12–13px
+
+Use comfortable line heights and strong visual hierarchy.
+
+LAYOUT
+
+Create a desktop-first application dashboard with:
+
+1. fixed collapsible left sidebar
+2. top application header
+3. main scrollable workspace
+4. responsive tablet/mobile behavior
+
+Sidebar width:
+240px expanded
+72px collapsed
+
+Header height:
+64px
+
+Content max width should adapt naturally to large monitors.
+
+Use an 8px spacing system with approximately:
+8px, 12px, 16px, 24px, 32px spacing.
+
+Cards:
+10–12px border radius
+1px subtle border
+minimal shadow
+no excessively rounded pill-shaped containers
+
+SIDEBAR
+
+At the top show a simple shield/network logo and:
+
+IPsec Sentinel
+AI Protocol Intelligence
+
+Navigation:
+
+Overview
+
+Analysis
+- Traffic Analysis
+- IPsec Sessions
+- Security Associations
+- Traffic Classification
+
+VPN Lab
+- Testbed
+- Captures
+
+Security
+- Security Assessment
+- Threat Matrix
+
+Intelligence
+- AI Insights
+- Models & Dataset
+
+Reports
+
+Settings
+
+Use appropriate Lucide icons.
+
+Highlight the active navigation item using a subtle cyan tinted background and cyan icon/text.
+
+At the bottom of the sidebar show:
+
+System Status
+● Analysis Engine Online
+
+and a compact user profile:
+Security Analyst
+Administrator
+
+TOP HEADER
+
+Header should contain:
+
+left:
+breadcrumb such as
+Analysis / Traffic Analysis
+
+center/right:
+global search box:
+"Search IP, SPI, session, protocol..."
+
+Live Capture status indicator
+
+notification bell
+
+help icon
+
+analyst avatar
+
+Also include a button:
++ New Analysis
+
+Use cyan as the primary CTA color but keep it restrained.
+
+PAGE 1 — SECURITY OVERVIEW DASHBOARD
+
+This is the main dashboard users see after login.
+
+At the top:
+
+Title:
+Security Overview
+
+Subtitle:
+"Real-time visibility into IPsec VPN security posture, protocol behavior and encrypted traffic intelligence."
+
+On the right include:
+
+time range selector:
+Last 24 Hours
+
+button:
+Start Live Capture
+
+button:
+Upload PCAP
+
+FIRST ROW — KPI CARDS
+
+Create five compact KPI cards.
+
+1. Overall Security Score
+82 / 100
+Status: Good
+small circular progress indicator
+
+2. Active IPsec Tunnels
+12
++2 in last hour
+
+3. Security Associations
+28
+24 Healthy
+4 Attention
+
+4. Critical Findings
+3
+2 configuration
+1 cryptographic
+
+5. AI Confidence
+94.6%
+Across analyzed sessions
+
+Keep these cards compact rather than oversized.
+
+SECOND ROW
+
+Large Security Posture panel.
+
+Create a semicircular or radial security score visualization:
+82 / 100
+
+Breakdown:
+
+Cryptography — 91
+Configuration — 78
+Key Management — 84
+Replay Protection — 96
+Metadata Exposure — 66
+
+Show horizontal progress bars for each.
+
+Beside this create:
+
+Risk Distribution
+
+Donut chart:
+Critical 3
+High 7
+Medium 12
+Low 24
+
+Use:
+red
+orange
+amber
+green
+
+THIRD ROW
+
+Create a wide:
+
+IPsec Traffic Activity
+
+smooth line/area chart showing:
+IKE packets
+ESP packets
+Normal traffic
+
+X-axis:
+last 24 hours
+
+Y-axis:
+Packets/sec
+
+Allow filter chips:
+All
+IKE
+ESP
+AH
+Normal
+
+Beside it:
+
+Protocol Distribution
+
+IKEv2 — 62%
+IKEv1 — 18%
+ESP — 15%
+AH — 5%
+
+Use a clean donut or bar visualization.
+
+FOURTH ROW — CRYPTOGRAPHIC CONFIGURATION
+
+Create a panel titled:
+
+Cryptographic Profile Distribution
+
+Horizontal bars:
+
+AES-256-GCM — 42%
+AES-256-CBC + SHA-256 — 31%
+AES-128-GCM — 17%
+AES-128-CBC + SHA-1 — 10%
+
+Flag AES-128-CBC + SHA-1 with a warning badge:
+Review Required
+
+Create another panel:
+
+DH Group Distribution
+
+Group 14
+Group 19
+Group 20
+Group 2
+
+Clearly mark Group 2:
+Weak
+
+FIFTH ROW — AI SECURITY INSIGHTS
+
+Create a sophisticated panel:
+
+AI Security Insights
+
+Use an AI sparkle icon but avoid making it visually gimmicky.
+
+Example insights:
+
+High Risk
+Legacy SHA-1 authentication detected in VPN-GW-04.
+Recommendation: Migrate to SHA-256 or AES-GCM authentication.
+
+Medium Risk
+PFS disabled for 2 active Security Associations.
+Recommendation: Enable Perfect Forward Secrecy using DH Group 19 or stronger.
+
+Information
+ESP traffic behavior suggests video streaming activity with 92% confidence.
+
+Each insight should show:
+severity
+finding
+affected asset/session
+confidence
+action button: Investigate
+
+NEXT PANEL
+
+Recent Security Events
+
+Create a compact professional table.
+
+Columns:
+
+Time
+Source
+Destination
+Protocol
+Encryption
+Mode
+Risk
+AI Confidence
+
+Example rows:
+
+10:42:18
+10.24.18.12
+172.16.4.20
+ESP
+AES-256-GCM
+Tunnel
+Low
+97%
+
+10:41:03
+10.24.18.18
+172.16.4.42
+IKEv2
+AES-128-CBC
+Tunnel
+High
+91%
+
+Use monospace typography for IP addresses.
+
+PAGE 2 — TRAFFIC ANALYSIS
+
+This page should resemble a modern intelligent packet-analysis workspace without copying Wireshark.
+
+Top section:
+
+Traffic Analysis
+
+Subtitle:
+"Inspect captured and live network traffic using automated protocol intelligence."
+
+Actions:
+
+Upload PCAP
+Start Live Capture
+Stop Capture
+Export
+
+Create a drag-and-drop PCAP upload zone when no capture is loaded.
+
+When data exists display summary cards:
+
+Total Packets
+1,284,392
+
+IPsec Packets
+824,118
+
+IKE Exchanges
+62
+
+ESP Sessions
+14
+
+Capture Duration
+18m 42s
+
+Below create packet filters:
+
+Protocol
+Source IP
+Destination IP
+Risk
+Timestamp
+Search
+
+Add quick filter chips:
+
+IKE
+ESP
+AH
+IPv4
+IPv6
+Encrypted
+Suspicious
+
+MAIN PACKET TABLE
+
+Columns:
+
+#
+Timestamp
+Source
+Destination
+Protocol
+Length
+SPI
+Info
+AI Flag
+
+Example information:
+
+IKE_SA_INIT
+IKE_AUTH
+ESP Encrypted Payload
+NAT-T Keepalive
+CREATE_CHILD_SA
+
+Selecting a packet should open a right-side inspection drawer.
+
+PACKET INSPECTOR DRAWER
+
+Sections:
+
+Packet Summary
+IP Header
+IKE / ESP Header
+Security Association
+Cryptographic Parameters
+AI Interpretation
+
+Example:
+
+Protocol: ESP
+SPI: 0x4A23D91F
+Sequence: 18432
+Source: 10.24.18.12
+Destination: 172.16.4.20
+
+AI Interpretation:
+
+"Packet belongs to an established AES-256-GCM tunnel-mode Security Association. Packet-size and timing behavior is consistent with video streaming traffic."
+
+Confidence:
+92%
+
+PAGE 3 — IPSEC SESSIONS
+
+Create a clear session management table.
+
+Columns:
+
+Tunnel
+Initiator
+Responder
+IKE
+Mode
+Encryption
+Authentication
+DH
+PFS
+Lifetime
+Status
+Risk
+
+Example:
+
+VPN-GW-01
+10.10.2.1
+172.16.10.1
+IKEv2
+Tunnel
+AES-256-GCM
+AEAD
+Group 19
+Enabled
+7h 42m
+Active
+Low
+
+Create colored status badges but use subtle backgrounds.
+
+Clicking a session opens a detailed session page.
+
+SESSION DETAILS PAGE
+
+Header:
+
+VPN-GW-01 ↔ Branch-04
+
+Status:
+Active
+
+Risk:
+Low
+
+Sections:
+
+Tunnel Overview
+IKE Negotiation
+Security Associations
+Cryptography
+Traffic Behavior
+Security Findings
+
+Create an IKE negotiation timeline:
+
+1. IKE_SA_INIT
+2. Key Exchange
+3. Algorithm Negotiation
+4. IKE_AUTH
+5. Authentication Verified
+6. CHILD_SA Established
+
+Use a clean horizontal or vertical timeline.
+
+PAGE 4 — SECURITY ASSOCIATIONS
+
+Create SA summary cards:
+
+Active SAs
+Expired SAs
+Rekey Required
+Replay Protected
+
+SA table:
+
+SPI
+Direction
+Source
+Destination
+Encryption
+Authentication
+Sequence
+Lifetime
+Replay Protection
+Status
+
+Include a circular lifetime indicator for each SA.
+
+PAGE 5 — TRAFFIC CLASSIFICATION
+
+This page focuses on AI prediction of traffic inside encrypted ESP.
+
+Header:
+
+Encrypted Traffic Intelligence
+
+Subtitle:
+"AI-assisted inference of application traffic without decrypting ESP payloads."
+
+Cards:
+
+Analyzed Flows
+2,842
+
+Classified
+2,617
+
+Average Confidence
+93.4%
+
+Unknown
+225
+
+Create an AI classification chart for:
+
+Web Browsing
+Video Streaming
+VoIP
+WhatsApp / Messaging
+Email
+ICMP
+Unknown
+
+Use a horizontal bar chart.
+
+Create table:
+
+Flow ID
+Source
+Destination
+Packets
+Avg Packet Size
+Duration
+Predicted Traffic
+Confidence
+
+Example:
+
+FLOW-8721
+10.10.12.18
+172.16.2.44
+12,480
+1,214 B
+08:42
+Video Streaming
+96%
+
+When selected show:
+
+Traffic Fingerprint
+
+Packet size distribution
+Burst pattern
+Inter-arrival timing
+Flow duration
+Directional ratio
+
+and:
+
+AI Prediction
+Video Streaming — 96%
+
+Alternative predictions:
+Web — 2.4%
+VoIP — 1.1%
+Other — 0.5%
+
+Clearly communicate that this is AI inference, not decrypted payload inspection.
+
+PAGE 6 — VPN TESTBED
+
+Design this as a visual experiment configuration workspace.
+
+Title:
+VPN Testbed
+
+Description:
+"Generate controlled IPsec environments for dataset creation and security evaluation."
+
+Configuration panel:
+
+IP Version
+IPv4 / IPv6
+
+IPsec Mode
+Tunnel / Transport
+
+IKE Version
+IKEv1 / IKEv2
+
+Encryption
+AES-128
+AES-256
+AES-GCM
+AES-CBC
+
+Authentication
+SHA-1
+SHA-256
+SHA-384
+HMAC
+
+DH Group
+Group 2
+Group 14
+Group 19
+Group 20
+Group 21
+
+Perfect Forward Secrecy
+Enabled / Disabled
+
+Traffic Type
+
+Web Browsing
+Video Streaming
+VoIP
+Messaging
+Email
+ICMP
+
+Include button:
+
+Generate Test Scenario
+
+Right side should show:
+
+Testbed Topology
+
+Represent visually:
+
+Traffic Generator
+↓
+VPN Gateway A
+⇄ Encrypted IPsec Tunnel
+VPN Gateway B
+↓
+Target Network
+
+Use simple network nodes and connectors rather than illustrations.
+
+Below show:
+
+Active Scenarios
+
+Scenario ID
+Mode
+Cipher
+IKE
+DH
+Traffic
+Status
+
+PAGE 7 — SECURITY ASSESSMENT
+
+This is one of the most visually important pages.
+
+At top show:
+
+Security Assessment
+VPN-GW-04 / Session 7821
+
+Overall Risk Score:
+
+68 / 100
+Moderate Risk
+
+Create category scores:
+
+Cryptographic Strength
+72 / 100
+
+Key Exchange
+88 / 100
+
+Authentication
+91 / 100
+
+Forward Secrecy
+45 / 100
+
+Replay Protection
+100 / 100
+
+Metadata Exposure
+58 / 100
+
+Below create:
+
+Security Findings
+
+Each finding should have:
+
+Severity
+Finding
+Evidence
+Affected Component
+Recommendation
+Status
+
+Example:
+
+HIGH
+
+Weak Diffie-Hellman Group
+
+Evidence:
+DH Group 2 detected during IKE negotiation.
+
+Risk:
+Insufficient security margin for modern deployments.
+
+Recommendation:
+Migrate to DH Group 19, 20 or stronger according to organizational requirements.
+
+Status:
+Open
+
+Include similar findings for:
+
+PFS disabled
+SHA-1 authentication
+Long SA lifetime
+Replay protection disabled
+Legacy IKEv1
+Metadata exposure
+
+PAGE 8 — THREAT MATRIX
+
+Build a professional matrix/table.
+
+Columns:
+
+Threat
+Likelihood
+Impact
+Severity
+Affected Asset
+Evidence
+Mitigation
+
+Threat examples:
+
+Weak Cryptography
+Replay Attack Exposure
+Downgrade Risk
+Metadata Leakage
+Key Compromise Impact
+Legacy Protocol Usage
+Long-Lived Security Association
+
+Allow filtering by:
+Critical
+High
+Medium
+Low
+
+PAGE 9 — AI INSIGHTS
+
+Title:
+AI Protocol Intelligence
+
+Create model overview:
+
+Protocol Identification Model
+98.2% accuracy
+
+Traffic Classification Model
+94.7% accuracy
+
+Configuration Risk Engine
+96.1% validation accuracy
+
+Show:
+
+AI Confidence Distribution
+
+and:
+
+Recent AI Predictions
+
+Each result should explain why the model reached the prediction.
+
+Example:
+
+Predicted:
+Video Streaming
+
+Confidence:
+94%
+
+Primary indicators:
+High packet volume
+Stable downstream burst pattern
+Large average packet size
+Low inter-arrival variance
+Long session duration
+
+Add an important small disclaimer:
+
+"AI confidence represents model certainty based on observed metadata and traffic behavior. It does not indicate decryption of ESP payloads."
+
+PAGE 10 — REPORTS
+
+Create a professional report management screen.
+
+Buttons:
+
+Generate Executive Report
+Generate Technical Report
+Export PDF
+
+Report cards:
+
+Executive Security Assessment
+Technical IPsec Analysis
+Cryptographic Compliance Report
+Traffic Intelligence Report
+
+Report history table:
+
+Report
+Target
+Generated
+Risk Score
+Status
+Actions
+
+Create report preview UI containing:
+
+Executive Summary
+Overall Risk Score
+Critical Findings
+Protocol Overview
+Cryptographic Assessment
+Traffic Classification
+Threat Matrix
+Recommendations
+AI Confidence
+
+PAGE 11 — DATASET & MODEL MANAGEMENT
+
+Dataset statistics:
+
+Total Captures
+Training Samples
+Validation Samples
+Protocols Covered
+Traffic Classes
+
+Create dataset distribution charts.
+
+Show supported labels:
+
+IKEv1
+IKEv2
+ESP
+AH
+
+AES-128
+AES-256
+AES-GCM
+AES-CBC
+
+Tunnel
+Transport
+
+Web
+Video
+VoIP
+Messaging
+Email
+ICMP
+
+Model cards:
+
+Protocol Classifier
+Traffic Classifier
+Security Risk Engine
+
+Each model shows:
+
+Version
+Accuracy
+F1 Score
+Last trained
+Status
+
+PAGE 12 — SETTINGS
+
+Sections:
+
+Capture Settings
+Analysis Engine
+AI Models
+Risk Thresholds
+Report Preferences
+System Integrations
+User & Access Management
+
+INTERACTION DESIGN
+
+Make the prototype feel functional.
+
+Implement realistic frontend interactions using mock state:
+
+- sidebar collapse
+- page navigation
+- searchable tables
+- filter dropdowns
+- table row selection
+- tabs
+- modal dialogs
+- packet detail drawer
+- upload PCAP modal
+- start/stop capture UI states
+- report preview
+- tooltip explanations
+- risk filters
+- time-range selection
+- responsive navigation
+- loading skeletons
+- empty states
+
+Add subtle micro-interactions:
+150–200ms transitions
+
+Do not use distracting movement.
+
+DATA VISUALIZATION
+
+Charts should look technical and professional.
+
+Use:
+line charts
+donut charts
+horizontal bars
+radial progress
+timelines
+risk matrices
+
+Grid lines should be subtle.
+
+Tooltips should have a dark navy surface and clear labels.
+
+Do not use unnecessary 3D charts.
+
+STATUS BADGES
+
+Use compact badges:
+
+Active — green
+Secure — green
+Low — green
+
+Attention — amber
+Medium — amber
+
+High — orange
+
+Critical — red
+
+Analyzing — blue
+
+AI Prediction — purple
+
+Keep badges understated rather than bright pills.
+
+UX DETAILS
+
+Every important technical term should have optional tooltip support.
+
+Examples:
+
+PFS
+SPI
+Security Association
+Replay Protection
+DH Group
+IKE
+ESP
+AH
+
+Tooltips should provide one-sentence explanations so that non-expert users can understand the dashboard.
+
+For potentially dangerous findings, show both:
+"What was detected"
+and
+"Recommended action"
+
+Avoid displaying raw data without context.
+
+EMPTY STATES
+
+Create polished empty states.
+
+For Traffic Analysis:
+
+"No capture loaded"
+
+"Upload a PCAP file or start a live capture to begin protocol analysis."
+
+Buttons:
+Upload PCAP
+Start Live Capture
+
+For Reports:
+
+"No reports generated yet."
+
+"Complete an analysis and generate your first security assessment."
+
+RESPONSIVENESS
+
+Desktop should be the priority because this is an analyst application.
+
+Still ensure:
+
+Tablet:
+collapse sidebar automatically.
+
+Mobile:
+replace sidebar with drawer navigation.
+stack KPI cards.
+allow tables to horizontally scroll.
+keep key actions accessible.
+
+ACCESSIBILITY
+
+Maintain WCAG-friendly contrast.
+
+Do not rely only on color for severity.
+
+Pair colors with:
+icons
+labels
+text
+
+All buttons should have:
+hover
+focus
+disabled
+loading states.
+
+FINAL DESIGN QUALITY
+
+The product should visually communicate:
+
+Cybersecurity + Network Intelligence + AI-assisted Analysis.
+
+The dashboard should feel like something a professional security analyst could genuinely use, not a student-project template.
+
+Use restrained styling, excellent spacing, clear hierarchy, realistic technical information, and strong data visualization.
+
+Prioritize:
+1. Overview Dashboard
+2. Traffic Analysis
+3. IPsec Session Detail
+4. Security Assessment
+5. Traffic Classification
+6. VPN Testbed
+7. Reports
+8. remaining screens
+
+Build reusable design-system components so all pages remain visually consistent.
+
+For this first iteration:
+- focus on frontend/UI/UX
+- use realistic mock cybersecurity data
+- make navigation and interactions functional
+- do not create a backend
+- do not connect Supabase
+- do not implement actual packet processing yet
+- do not implement the ML model yet
+
+The objective is to create a polished, jury-ready frontend prototype whose components can later be connected to our IPsec analysis backend and AI classification engine.
