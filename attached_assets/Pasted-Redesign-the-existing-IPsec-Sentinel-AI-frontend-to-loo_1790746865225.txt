@@ -1,0 +1,239 @@
+Redesign the existing IPsec Sentinel AI frontend to look like a premium enterprise cybersecurity product.
+
+IMPORTANT:
+- Keep all existing pages, routes, data, features, tables and functionality.
+- Do not rebuild from scratch.
+- Only improve the visual design, colors, typography, spacing, charts, cards and interactions.
+
+STYLE GOAL
+
+Make it feel like a top-tier product inspired by the design quality of Linear, Vercel, Cloudflare, Wiz, Snyk and NVIDIA enterprise software.
+
+It should feel like:
+AI Security Operations Command Center
++
+Enterprise SOC
++
+Network Intelligence Platform
+
+Avoid:
+- generic dark admin dashboard
+- neon hacker style
+- matrix green
+- excessive cyan
+- heavy glassmorphism
+- bright borders
+- gaming UI
+- too many gradients
+
+COLOR SYSTEM
+
+Background:
+#06080D
+
+Sidebar:
+#070A10
+
+Cards:
+#0D121B
+
+Elevated surfaces:
+#111824
+
+Borders:
+rgba(148,163,184,0.12)
+
+Primary brand:
+#4F7CFF
+
+Secondary brand:
+#8566FF
+
+AI accent:
+#A970FF
+
+Network telemetry:
+#36C5F0
+
+Success:
+#32D583
+
+Warning:
+#FDB022
+
+High risk:
+#F79009
+
+Critical:
+#F04438
+
+Text:
+Primary #F7F9FC
+Secondary #97A3B6
+Muted #667085
+
+Use blue/violet only for branding and AI.
+Use cyan only for network data.
+Use green/red/orange only for security status.
+
+TYPOGRAPHY
+
+Use Geist or Inter.
+
+Use Geist Mono for:
+- IP addresses
+- SPI values
+- timestamps
+- protocols
+- technical IDs
+
+Page title:
+30–32px, semibold
+
+KPI values:
+28–32px
+
+Body:
+13–14px
+
+Make typography clean, modern and engineering-focused.
+
+SIDEBAR
+
+Make the sidebar minimal and premium.
+
+Do not use large cyan active buttons.
+
+Active item:
+- subtle blue-violet background
+- 2px left indicator
+- blue-violet icon
+- white text
+
+Navigation items should mostly remain transparent.
+
+CARDS
+
+Use:
+- subtle dark gradients
+- thin borders
+- soft shadows
+- 10px radius
+- 20–24px padding
+
+Do not use bright borders around every card.
+
+Create more depth between:
+background → cards → elevated panels → dialogs.
+
+BUTTONS
+
+Primary button:
+blue-violet gradient
+
+#4F7CFF → #8566FF
+
+Secondary buttons:
+dark neutral background with subtle border.
+
+Do not make every button colorful.
+
+KPI CARDS
+
+Make them more premium and minimal.
+
+Use:
+small muted label
+large number
+short context text
+subtle icon
+
+Example:
+
+Overall Security Score
+82 / 100
+Good posture · +4 this week
+
+Only highlight important values.
+
+CHARTS
+
+Make charts look like enterprise observability software.
+
+Use:
+IKE: #36C5F0
+ESP: #4F7CFF
+Normal: #8566FF
+
+Use thin lines, subtle grid lines and low-opacity fills.
+
+Improve donut charts and radial gauges with thinner rings and better spacing.
+
+SECURITY SCORE
+
+Replace the generic cyan ring with a premium radial gauge using:
+
+#4F7CFF → #8566FF
+
+Show:
+
+82
+Security Score
+
+RISK COLORS
+
+Critical: #F04438
+High: #F79009
+Medium: #FDB022
+Low: #32D583
+
+Keep the rest of the interface neutral.
+
+TABLES
+
+Use unified dark surfaces instead of boxed rows.
+
+Add:
+- subtle separators
+- clean hover states
+- monospace IP addresses
+- compact status indicators
+
+Avoid large colorful badges.
+
+AI COMPONENTS
+
+Give AI components a consistent blue-violet identity.
+
+Example:
+
+AI ANALYSIS
+94.6% confidence
+
+Use very subtle purple glow only on important AI elements.
+
+MICRO INTERACTIONS
+
+Use subtle 150–200ms transitions.
+
+Add:
+- soft hover borders
+- clean button hover
+- subtle chart animations
+- smooth sidebar interaction
+
+No dramatic movement.
+
+FINAL RESULT
+
+The website should NOT look like:
+- a student project
+- a Lovable template
+- a generic admin dashboard
+
+It should feel like:
+- a funded cybersecurity startup
+- a professional SOC platform
+- a real enterprise network-security product
+
+Keep the current structure and redesign the entire visual system consistently across every page.

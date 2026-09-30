@@ -18,8 +18,8 @@ import {
 
 type PageId = 'overview' | 'traffic' | 'sessions' | 'sas' | 'classification' | 'testbed' | 'captures' | 'assessment' | 'threats' | 'insights' | 'reports' | 'models' | 'settings' | 'session-detail';
 
-const cyan = '#22b8cf';
-const riskColors: Record<string, string> = { Critical: '#ef4444', High: '#f28c45', Medium: '#f2b84b', Low: '#42c988', Attention: '#f2b84b' };
+const cyan = '#36c5f0';
+const riskColors: Record<string, string> = { Critical: '#f04438', High: '#f79009', Medium: '#fdb022', Low: '#32d583', Attention: '#fdb022' };
 const activityData = [
   { time:'00:00', ike:32, esp:152, normal:100 }, { time:'02:00', ike:24, esp:125, normal:82 },
   { time:'04:00', ike:45, esp:176, normal:91 }, { time:'06:00', ike:34, esp:208, normal:138 },
@@ -28,8 +28,8 @@ const activityData = [
   { time:'16:00', ike:66, esp:298, normal:194 }, { time:'18:00', ike:43, esp:238, normal:168 },
   { time:'20:00', ike:58, esp:282, normal:205 }, { time:'22:00', ike:38, esp:196, normal:147 },
 ];
-const riskData = [{name:'Critical',value:3,color:'#ef4444'},{name:'High',value:7,color:'#f28c45'},{name:'Medium',value:12,color:'#f2b84b'},{name:'Low',value:24,color:'#42c988'}];
-const protocolData = [{name:'IKEv2',value:62,color:'#22b8cf'},{name:'IKEv1',value:18,color:'#3b82f6'},{name:'ESP',value:15,color:'#8b5cf6'},{name:'AH',value:5,color:'#60748b'}];
+const riskData = [{name:'Critical',value:3,color:'#f04438'},{name:'High',value:7,color:'#f79009'},{name:'Medium',value:12,color:'#fdb022'},{name:'Low',value:24,color:'#32d583'}];
+const protocolData = [{name:'IKEv2',value:62,color:'#36c5f0'},{name:'IKEv1',value:18,color:'#4f7cff'},{name:'ESP',value:15,color:'#8566ff'},{name:'AH',value:5,color:'#667085'}];
 const cryptoData = [{label:'AES-256-GCM',value:42},{label:'AES-256-CBC + SHA-256',value:31},{label:'AES-128-GCM',value:17},{label:'AES-128-CBC + SHA-1',value:10,warning:true}];
 const sessions = [
   ['VPN-GW-01','10.10.2.1','172.16.10.1','IKEv2','Tunnel','AES-256-GCM','AEAD','Group 19','Enabled','7h 42m','Active','Low'],
@@ -78,14 +78,14 @@ function Badge({ children, tone }: {children:string; tone?:string}) {
   return <span className={`badge ${value}`}>{children}</span>;
 }
 function Panel({title,children,action,icon:Icon}: {title:string;children:any;action?:any;icon?:typeof Shield}) {
-  return <section className="card"><div className="card-head"><h2 className="card-title">{Icon && <Icon size={15} color="#45c5d4"/>}{title}</h2>{action}</div>{children}</section>;
+  return <section className="card"><div className="card-head"><h2 className="card-title">{Icon && <Icon size={15} color="#7f8a9d"/>}{title}</h2>{action}</div>{children}</section>;
 }
 function Stat({label,value,foot,icon:Icon,accent}: {label:string;value:string;foot:string;icon?:typeof Shield;accent?:string}) {
   return <div className="card kpi"><div className="kpi-label">{label}</div>{Icon&&<Icon className="kpi-icon" size={16}/>}<div className="kpi-value" style={accent?{color:accent}:undefined}>{value}</div><div className="kpi-foot">{foot}</div></div>;
 }
 function ScoreRing({score,size=148}: {score:number;size?:number}) {
-  const r=size*.42,c=2*Math.PI*r,stroke=size*.075;
-  return <div className="score-ring" style={{width:size,height:size}}><svg width={size} height={size}><circle cx={size/2} cy={size/2} r={r} fill="none" stroke="#24364d" strokeWidth={stroke}/><circle cx={size/2} cy={size/2} r={r} fill="none" stroke={score<70?'#f2b84b':cyan} strokeWidth={stroke} strokeLinecap="round" strokeDasharray={`${c*score/100} ${c}`} /></svg><div className="score-ring-label"><div className="score-number">{score}</div><div className="score-denom">/ 100</div><div className="score-quality">{score>=80?'Good':'Moderate Risk'}</div></div></div>;
+  const r=size*.42,c=2*Math.PI*r,stroke=size*.058;
+  return <div className="score-ring" style={{width:size,height:size}}><svg width={size} height={size}><defs><linearGradient id="score-ring-gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#4f7cff"/><stop offset="100%" stopColor="#8566ff"/></linearGradient></defs><circle cx={size/2} cy={size/2} r={r} fill="none" stroke="rgba(148,163,184,.12)" strokeWidth={stroke}/><circle cx={size/2} cy={size/2} r={r} fill="none" stroke={score<70?'#fdb022':'url(#score-ring-gradient)'} strokeWidth={stroke} strokeLinecap="round" strokeDasharray={`${c*score/100} ${c}`} /></svg><div className="score-ring-label"><div className="score-number">{score}</div><div className="score-denom">/ 100</div><div className="score-quality">{score>=80?'Good':'Moderate Risk'}</div></div></div>;
 }
 function RiskBadge({risk}:{risk:string}) { return <Badge tone={risk.toLowerCase()}>{risk}</Badge>; }
 function AppShell() {
@@ -141,9 +141,9 @@ function AppShell() {
 
   function PageHead({title,subtitle,actions}:{title:string;subtitle:string;actions?:any}) { return <div className="page-head"><div><h1 className="page-title">{title}</h1><p className="page-subtitle">{subtitle}</p></div><div className="head-actions">{actions}</div></div>; }
   function activityChart() {
-    return <div className="chart-box"><ResponsiveContainer width="100%" height="100%"><AreaChart data={activityData} margin={{top:8,right:8,left:-20,bottom:0}}><defs><linearGradient id="gIke" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#22b8cf" stopOpacity={.25}/><stop offset="100%" stopColor="#22b8cf" stopOpacity={0}/></linearGradient><linearGradient id="gEsp" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#3b82f6" stopOpacity={.2}/><stop offset="100%" stopColor="#3b82f6" stopOpacity={0}/></linearGradient></defs><CartesianGrid stroke="#22344a" strokeDasharray="3 5" vertical={false}/><XAxis dataKey="time" tick={{fill:'#778ba2',fontSize:9}} axisLine={{stroke:'#2a3b51'}} tickLine={false}/><YAxis tick={{fill:'#778ba2',fontSize:9}} axisLine={false} tickLine={false}/><Tooltip contentStyle={{background:'#112137',border:'1px solid #2a4059',borderRadius:6,color:'#dfeaf1',fontSize:10}}/><Area type="monotone" dataKey="ike" stroke="#22b8cf" fill="url(#gIke)" strokeWidth={2} name="IKE packets"/><Area type="monotone" dataKey="esp" stroke="#3b82f6" fill="url(#gEsp)" strokeWidth={2} name="ESP packets"/><Area type="monotone" dataKey="normal" stroke="#8b5cf6" fill="none" strokeWidth={1.5} name="Normal traffic"/></AreaChart></ResponsiveContainer></div>;
+    return <div className="chart-box"><ResponsiveContainer width="100%" height="100%"><AreaChart data={activityData} margin={{top:8,right:8,left:-20,bottom:0}}><defs><linearGradient id="gIke" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#36c5f0" stopOpacity={.18}/><stop offset="100%" stopColor="#36c5f0" stopOpacity={0}/></linearGradient><linearGradient id="gEsp" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#4f7cff" stopOpacity={.16}/><stop offset="100%" stopColor="#4f7cff" stopOpacity={0}/></linearGradient></defs><CartesianGrid stroke="rgba(148,163,184,.12)" strokeDasharray="3 5" vertical={false}/><XAxis dataKey="time" tick={{fill:'#667085',fontSize:9}} axisLine={{stroke:'rgba(148,163,184,.18)'}} tickLine={false}/><YAxis tick={{fill:'#667085',fontSize:9}} axisLine={false} tickLine={false}/><Tooltip contentStyle={{background:'#111824',border:'1px solid rgba(148,163,184,.16)',borderRadius:8,color:'#e4e9f1',fontSize:10}}/><Area type="monotone" dataKey="ike" stroke="#36c5f0" fill="url(#gIke)" strokeWidth={1.8} name="IKE packets"/><Area type="monotone" dataKey="esp" stroke="#4f7cff" fill="url(#gEsp)" strokeWidth={1.8} name="ESP packets"/><Area type="monotone" dataKey="normal" stroke="#8566ff" fill="none" strokeWidth={1.5} name="Normal traffic"/></AreaChart></ResponsiveContainer></div>;
   }
-  function donut(data:any[],centerText?:string) { return <div style={{width:156,height:150,position:'relative',flexShrink:0}}><ResponsiveContainer width="100%" height="100%"><PieChart><Pie data={data} dataKey="value" nameKey="name" innerRadius={47} outerRadius={66} paddingAngle={3} stroke="none">{data.map((entry:any,index:number)=><Cell key={index} fill={entry.color}/>)}</Pie><Tooltip contentStyle={{background:'#112137',border:'1px solid #2a4059',borderRadius:6,color:'#eaf1f6',fontSize:10}}/></PieChart></ResponsiveContainer><div style={{position:'absolute',inset:0,display:'grid',placeContent:'center',textAlign:'center',pointerEvents:'none'}}><strong style={{fontSize:19,color:'#e8f0f5'}}>{centerText||data.reduce((a:any,b:any)=>a+b.value,0)}</strong><span style={{fontSize:9,color:'#8092a8'}}>events</span></div></div>; }
+  function donut(data:any[],centerText?:string) { return <div style={{width:156,height:150,position:'relative',flexShrink:0}}><ResponsiveContainer width="100%" height="100%"><PieChart><Pie data={data} dataKey="value" nameKey="name" innerRadius={52} outerRadius={66} paddingAngle={3} stroke="none">{data.map((entry:any,index:number)=><Cell key={index} fill={entry.color}/>)}</Pie><Tooltip contentStyle={{background:'#111824',border:'1px solid rgba(148,163,184,.16)',borderRadius:8,color:'#e4e9f1',fontSize:10}}/></PieChart></ResponsiveContainer><div style={{position:'absolute',inset:0,display:'grid',placeContent:'center',textAlign:'center',pointerEvents:'none'}}><strong style={{fontSize:19,color:'#f7f9fc'}}>{centerText||data.reduce((a:any,b:any)=>a+b.value,0)}</strong><span style={{fontSize:9,color:'#667085'}}>events</span></div></div>; }
 
   function Overview() {
     const scores: [string, number][]=[['Cryptography',91],['Configuration',78],['Key Management',84],['Replay Protection',96],['Metadata Exposure',66]];
