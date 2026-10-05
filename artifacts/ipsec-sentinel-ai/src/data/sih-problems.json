@@ -1,0 +1,1002 @@
+[
+  {
+    "sno": "101",
+    "organization": "MoSPI",
+    "title": "Develop an AI enabled learning platform that identifies competency gaps, recommends personalized training through integration with the iGOT Karmayogi ecosystem, and capable of generating Quizzes and Multiple choice questions (MCQs) from uploaded learning materials to strengthen capacity building in India's Official Statistical System.",
+    "category": "Software",
+    "psNumber": "SIH26101",
+    "submittedIdeas": "500/500",
+    "theme": "Smart Education",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "102",
+    "organization": "MoSPI",
+    "title": "Development of an AI-powered system to detect anomalies, fraud, and inefficiencies in MPLAD Scheme implementation regd.",
+    "category": "Software",
+    "psNumber": "SIH26102",
+    "submittedIdeas": "500/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "103",
+    "organization": "MoSPI",
+    "title": "Use case on web-based integrated project-monitoring platform",
+    "category": "Software",
+    "psNumber": "SIH26103",
+    "submittedIdeas": "500/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "104",
+    "organization": "All India Council for Technical Education (Cyber Security Cell)",
+    "title": "AI-Powered Real-Time Detection and Prevention of Voice Cloning Impersonation Attacks",
+    "category": "Software",
+    "psNumber": "SIH26104",
+    "submittedIdeas": "500/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "105",
+    "organization": "All India Council for Technical Education (Cyber Security Cell)",
+    "title": "AI-Powered Continuous Cyber Risk Quantification and Investment Optimization Platform",
+    "category": "Software",
+    "psNumber": "SIH26105",
+    "submittedIdeas": "283/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "106",
+    "organization": "All India Council for Technical Education (Cyber Security Cell)",
+    "title": "AI-Powered Email Threat Detection, GeoLocation and Forensic Intelligence Platform",
+    "category": "Software",
+    "psNumber": "SIH26106",
+    "submittedIdeas": "500/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "107",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution",
+    "title": "Al-powered Intelligent Assistant for Indian Standards and BIS Services for Industries and Consumers",
+    "category": "Software",
+    "psNumber": "SIH26107",
+    "submittedIdeas": "500/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "108",
+    "organization": "Ministry of Consumer Affairs, Food & Public Distribution",
+    "title": "AI-Powered Recommendation Engine for Identifying Applicable Indian Standards for Procurement Specifications",
+    "category": "Software",
+    "psNumber": "SIH26108",
+    "submittedIdeas": "371/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "109",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "title": "Al-Based Predictive Modelling for Early Forecasting of Bovine Mastitis in lndian Dairy Farms",
+    "category": "Hardware",
+    "psNumber": "SIH26109",
+    "submittedIdeas": "242/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "110",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "title": "Development of a Low-Cost Light-weight Milk Chilling Can for Small-Scale Dairy Farmers",
+    "category": "Hardware",
+    "psNumber": "SIH26110",
+    "submittedIdeas": "500/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "111",
+    "organization": "Ministry of Fisheries, Animal Husbandry & Dairying",
+    "title": "Smart Al-Enabled Rapid Feed and Silage Quality Testing System for Dairy Farmers",
+    "category": "Software",
+    "psNumber": "SIH26111",
+    "submittedIdeas": "212/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "112",
+    "organization": "Autodesk",
+    "title": "Design and Develop a Modular Autonomous Mobile Robot (AMR) Platform for Smart Warehouse Automation",
+    "category": "Hardware",
+    "psNumber": "SIH26112",
+    "submittedIdeas": "204/500",
+    "theme": "Robotics and Drones",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "113",
+    "organization": "Autodesk",
+    "title": "Human augmentation technologies are transforming healthcare,rehabilitation, industrial ergonomics, assistive living, sports, and personal mobility by improving human capabilities and enhancing quality of life.",
+    "category": "Hardware",
+    "psNumber": "SIH26113",
+    "submittedIdeas": "253/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "114",
+    "organization": "Autodesk",
+    "title": "Smart City Site Planning using Autodesk Forma Site Design",
+    "category": "Software",
+    "psNumber": "SIH26114",
+    "submittedIdeas": "136/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "115",
+    "organization": "Autodesk",
+    "title": "Design and Develop a Smart Mobile Medical-Waste Collection and Segregation System",
+    "category": "Software",
+    "psNumber": "SIH26115",
+    "submittedIdeas": "278/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "116",
+    "organization": "Autodesk",
+    "title": "Urban Mixed-Use Design Challenge-Design a centrally located mixed-use building in Autodesk Revit with commercial spaces (Ground + 1st floor) and residential units (up to 8 floors). 1 Level of Basement (Car Parking + EV Charging), Total (B+G+9)(Note: Plot size and all required dimensions may be assumed by students (in mm units).",
+    "category": "Software",
+    "psNumber": "SIH26116",
+    "submittedIdeas": "124/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "117",
+    "organization": "Mangalore Refinery and Petrochemicals Limited (MRPL)",
+    "title": "Sovereign On-Premise Agentic AI Workbench using Open-Weight Multimodal LLMs for Confidential Industrial Work",
+    "category": "Software",
+    "psNumber": "SIH26117",
+    "submittedIdeas": "500/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "118",
+    "organization": "Mangalore Refinery and Petrochemicals Limited (MRPL)",
+    "title": "Passive Colorimetric H2S Exposure-Dosimeter Wristband with AI-Based Quantitative Reading",
+    "category": "Hardware",
+    "psNumber": "SIH26118",
+    "submittedIdeas": "260/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "119",
+    "organization": "Mangalore Refinery and Petrochemicals Limited (MRPL)",
+    "title": "Indigenous GPU-Accelerated Optimization Solver (Sovereign Alternative to Express / CEPLEX)",
+    "category": "Software",
+    "psNumber": "SIH26119",
+    "submittedIdeas": "149/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "120",
+    "organization": "Oil India Limited",
+    "title": "Digital Twin for Well-to-Surface Optimization of Cyclic Steam Stimulation (CSS) and Sucker Rod Pump (SRP) Operations for Heavy Oil Wells of Baghewala Field.",
+    "category": "Software",
+    "psNumber": "SIH26120",
+    "submittedIdeas": "208/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "121",
+    "organization": "Oil India Limited",
+    "title": "eRTMAC-NWIS (Nearby Wells Intelligence System): An AI-Powered Offset Well Knowledge and Decision Support Platform for Drilling Operations",
+    "category": "Software",
+    "psNumber": "SIH26121",
+    "submittedIdeas": "275/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "122",
+    "organization": "Oil India Limited",
+    "title": "Intelligent Data Capture & Schedule-Linking Layer for Infrastructure Project Management: Real-Time Actual Progress Tracking (Planning-to-Execution Bridge)",
+    "category": "Software",
+    "psNumber": "SIH26122",
+    "submittedIdeas": "265/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "123",
+    "organization": "Bharat Electronics Limited",
+    "title": "Edge-AI Based Distributed Fleet Coordination for Autonomous Mobile Robots (AMRs) in Smart Warehouses",
+    "category": "Software",
+    "psNumber": "SIH26123",
+    "submittedIdeas": "221/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "124",
+    "organization": "Bharat Electronics Limited",
+    "title": "AI-Powered Mobile Urban Intelligence Platform Using Public Transport Fleet",
+    "category": "Software",
+    "psNumber": "SIH26124",
+    "submittedIdeas": "500/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "125",
+    "organization": "Bharat Electronics Limited",
+    "title": "Blockchain-Based Secure Platform for Identity,Access Control, and Digital Asset Management",
+    "category": "Software",
+    "psNumber": "SIH26125",
+    "submittedIdeas": "286/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "126",
+    "organization": "Bharat Electronics Limited",
+    "title": "Vision Based Autonomous Navigation for Unmanned Ground Vehicle for Outdoor environment",
+    "category": "Software",
+    "psNumber": "SIH26126",
+    "submittedIdeas": "182/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "127",
+    "organization": "Bharat Electronics Limited",
+    "title": "City-Wide AI Engine for Multi-Camera ANPR Trajectory Tracking and Urban Traffic Analytics",
+    "category": "Software",
+    "psNumber": "SIH26127",
+    "submittedIdeas": "455/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "128",
+    "organization": "Government Of Maharashtra",
+    "title": "Efficient systems for early detection,prevention,and management of livestock diseases and animal health issues",
+    "category": "Software",
+    "psNumber": "SIH26128",
+    "submittedIdeas": "362/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "129",
+    "organization": "Government Of Maharashtra",
+    "title": "System integration and interoperability among government digital platforms,resulting in fragmented service delivery",
+    "category": "Software",
+    "psNumber": "SIH26129",
+    "submittedIdeas": "381/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "130",
+    "organization": "Government Of Maharashtra",
+    "title": "Efficiency in streamlining industrial approvals,compliance processes,and access to government support services",
+    "category": "Software",
+    "psNumber": "SIH26130",
+    "submittedIdeas": "282/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "131",
+    "organization": "Government Of Maharashtra",
+    "title": "Early detection and management of crop diseases and pest infestations",
+    "category": "Software",
+    "psNumber": "SIH26131",
+    "submittedIdeas": "500/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "132",
+    "organization": "Government Of Maharashtra",
+    "title": "Strengthening market linkages and price discovery for farmers",
+    "category": "Software",
+    "psNumber": "SIH26132",
+    "submittedIdeas": "500/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "133",
+    "organization": "Government Of Maharashtra",
+    "title": "Accessibility and quality of public healthcare services,particularly in rural and underserved areas",
+    "category": "Software",
+    "psNumber": "SIH26133",
+    "submittedIdeas": "500/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "134",
+    "organization": "Government Of Maharashtra",
+    "title": "Challenges in aligning skill development programs with industry requirements and emerging job market demands",
+    "category": "Software",
+    "psNumber": "SIH26134",
+    "submittedIdeas": "500/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "135",
+    "organization": "Government Of Maharashtra",
+    "title": "Difficulties in tracking employment outcomes,skill gaps, and the impact of skilling initiatives",
+    "category": "Software",
+    "psNumber": "SIH26135",
+    "submittedIdeas": "466/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "136",
+    "organization": "Government Of Maharashtra",
+    "title": "Startup friendly public procurement mechanism that enables government departments to identify,pilot, procure,and scale innovative solutions from eligible startups",
+    "category": "Software",
+    "psNumber": "SIH26136",
+    "submittedIdeas": "324/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "137",
+    "organization": "Egreen Quanta",
+    "title": "Quantum-Inspired Intelligent Traffic Route Optimization in Transportation Systems Using Metaheuristic Optimization",
+    "category": "Software",
+    "psNumber": "SIH26137",
+    "submittedIdeas": "253/500",
+    "theme": "Transportation & Logistics",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "138",
+    "organization": "Egreen Quanta",
+    "title": "Quantum-Inspired Fuel Consumption Prediction and Green Fleet Optimization",
+    "category": "Software",
+    "psNumber": "SIH26138",
+    "submittedIdeas": "166/500",
+    "theme": "Clean & Green Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "139",
+    "organization": "Egreen Quanta",
+    "title": "Hybrid Quantum Machine Learning Platform for Early Disease Detection",
+    "category": "Software",
+    "psNumber": "SIH26139",
+    "submittedIdeas": "370/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "140",
+    "organization": "Egreen Quanta",
+    "title": "AI-Based Interactive Quantum Algorithm Learning Platform",
+    "category": "Software",
+    "psNumber": "SIH26140",
+    "submittedIdeas": "308/500",
+    "theme": "Smart Education",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "141",
+    "organization": "Egreen Quanta",
+    "title": "Quantum-Inspired Cyber Threat Detection for Digital Signature Security",
+    "category": "Software",
+    "psNumber": "SIH26141",
+    "submittedIdeas": "193/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "142",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Deep Learning Based Super Resolution Mapping (SRM) from Medium Resolution Satellite Imageries",
+    "category": "Software",
+    "psNumber": "SIH26142",
+    "submittedIdeas": "254/500",
+    "theme": "Space Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "143",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Leveraging satellite imagery to determine Oil spills at sea along with AIS data correlations to identify vessel responsible for the spill.",
+    "category": "Software",
+    "psNumber": "SIH26143",
+    "submittedIdeas": "500/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "144",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Design & Development of a High-Sensitivity Micro barometer Infrasound sensor",
+    "category": "Hardware",
+    "psNumber": "SIH26144",
+    "submittedIdeas": "120/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "145",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "AI-Based Detection of Cyber Threats in Unidirectional IP Traffic",
+    "category": "Software",
+    "psNumber": "SIH26145",
+    "submittedIdeas": "444/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "146",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "AI-Powered Monitoring & Analysis of Bitcoin Transaction Traffic",
+    "category": "Software",
+    "psNumber": "SIH26146",
+    "submittedIdeas": "220/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "147",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Automated model for analysis of .IQ and .wav files along with signal parameter extraction",
+    "category": "Software",
+    "psNumber": "SIH26147",
+    "submittedIdeas": "203/500",
+    "theme": "Space Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "148",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Creation of scripts/functions with new programming language to commence Computer & Network forensic analysis without triggering security solutions",
+    "category": "Software",
+    "psNumber": "SIH26148",
+    "submittedIdeas": "168/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "149",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization",
+    "category": "Software",
+    "psNumber": "SIH26149",
+    "submittedIdeas": "182/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "150",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Development of a Multi-Vendor DVR/NVR Forensic Analysis Tool for Standardized Acquisition, Recovery, and Analysis of Surveillance Evidence.",
+    "category": "Software",
+    "psNumber": "SIH26150",
+    "submittedIdeas": "162/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "151",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Dark web threat actor de-anonymization",
+    "category": "Software",
+    "psNumber": "SIH26151",
+    "submittedIdeas": "230/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "152",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Social Media Analytics",
+    "category": "Software",
+    "psNumber": "SIH26152",
+    "submittedIdeas": "266/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "153",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "AI based Network Attack Forecasting from Network Traffic Data",
+    "category": "Software",
+    "psNumber": "SIH26153",
+    "submittedIdeas": "430/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "154",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Gen AI Platform for Automated Content Transformation",
+    "category": "Software",
+    "psNumber": "SIH26154",
+    "submittedIdeas": "273/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "155",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "AI-Driven Multi-Vendor Network Security Compliance Auditor",
+    "category": "Software",
+    "psNumber": "SIH26155",
+    "submittedIdeas": "188/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "156",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Universal Log Pre-processing Framework",
+    "category": "Software",
+    "psNumber": "SIH26156",
+    "submittedIdeas": "200/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "157",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Supervisory Analytics Tool for SOC Assessment (SAT-SA)",
+    "category": "Software",
+    "psNumber": "SIH26157",
+    "submittedIdeas": "167/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "158",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Single-Pass Drone Video to Accurate 3D Model Generation System",
+    "category": "Software",
+    "psNumber": "SIH26158",
+    "submittedIdeas": "266/500",
+    "theme": "Robotics and Drones",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "159",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "SecureMailScope: AI-Assisted Cryptographic Security Posture Assessment for Secure Email Communications",
+    "category": "Software",
+    "psNumber": "SIH26159",
+    "submittedIdeas": "247/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "160",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "AI-Powered IPsec VPN Protocol Analyzer and Security Assessment Framework",
+    "category": "Software",
+    "psNumber": "SIH26160",
+    "submittedIdeas": "199/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "161",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Dam Break Inundation Modelling Using Hydrodynamic Modelling of any River",
+    "category": "Software",
+    "psNumber": "SIH26161",
+    "submittedIdeas": "223/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "162",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "AI-Based Detection and Classification of Industrial Fires and Persistent Thermal Sources Using NASA FIRMS, OSM & Satellite Data",
+    "category": "Software",
+    "psNumber": "SIH26162",
+    "submittedIdeas": "451/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "163",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Security Assessment of the World Monitor application",
+    "category": "Software",
+    "psNumber": "SIH26163",
+    "submittedIdeas": "191/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "164",
+    "organization": "National Technical Research Organisation (NTRO)",
+    "title": "Enterprise Cryptographic Discovery & Analysis Tool (ECDAT)",
+    "category": "Software",
+    "psNumber": "SIH26164",
+    "submittedIdeas": "208/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "165",
+    "organization": "Oil India Limited",
+    "title": "AI/NLP Engine to Detect Serious Injury & Fatality (SIF) Precursors in OIL's Unsafe-Act/Unsafe-Condition and Near-Miss Reports",
+    "category": "Software",
+    "psNumber": "SIH26165",
+    "submittedIdeas": "304/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "166",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "Multi-modal, Sun angle and scale invariant image correspondence using Chandrayaan-2 optical images (OHRC, TMC and IIRS)",
+    "category": "Software",
+    "psNumber": "SIH26166",
+    "submittedIdeas": "325/500",
+    "theme": "Space Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "167",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "SatQuery AI - An Interactive Vision-Language Assistant for Multimodal Remote Sensing Image Analysis through Text Queries",
+    "category": "Software",
+    "psNumber": "SIH26167",
+    "submittedIdeas": "500/500",
+    "theme": "Space Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "168",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "AI-ML based Intelligent Dead Reckoning system for seamless navigation",
+    "category": "Software",
+    "psNumber": "SIH26168",
+    "submittedIdeas": "381/500",
+    "theme": "Smart Vehicles",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "169",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "Development of an AI-Based Virtual Camera Tracking System for Coarse Alignment of Mobile Free Space Optical Communication (FSOC) Terminals",
+    "category": "Software",
+    "psNumber": "SIH26169",
+    "submittedIdeas": "193/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "170",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "AI-Driven Anomaly Detection in Component Burn-In & Screening",
+    "category": "Software",
+    "psNumber": "SIH26170",
+    "submittedIdeas": "213/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "171",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "On-device Visual Perception for Light-weight Browser Agents",
+    "category": "Software",
+    "psNumber": "SIH26171",
+    "submittedIdeas": "499/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "172",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "Low Latency and Efficient Voice Activator for Edge Devices",
+    "category": "Hardware",
+    "psNumber": "SIH26172",
+    "submittedIdeas": "372/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "173",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "iTantra -Indian Multilingual TTS & STT Aided Neural Transceiver Radio Access for low bitrate links",
+    "category": "Software",
+    "psNumber": "SIH26173",
+    "submittedIdeas": "264/500",
+    "theme": "Smart Automation",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "174",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "AI Human Activity Recognition for On-board BAS Experiments",
+    "category": "Software",
+    "psNumber": "SIH26174",
+    "submittedIdeas": "247/500",
+    "theme": "Space Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "175",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "DepthWizard - Single-View Height Estimation and 3D Flythrough",
+    "category": "Software",
+    "psNumber": "SIH26175",
+    "submittedIdeas": "255/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "176",
+    "organization": "Indian Space Research Organisation(ISRO)",
+    "title": "ORCA Marine EcOsystem Reasoning with Collaborative Agents",
+    "category": "Software",
+    "psNumber": "SIH26176",
+    "submittedIdeas": "396/500",
+    "theme": "Space Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "177",
+    "organization": "Qualcomm Inc",
+    "title": "A deployable AI-powered autonomous drone that aids search-and-rescue operations by detecting people and hazards, thereby improving responder safety and reducing victim discovery time.",
+    "category": "Hardware",
+    "psNumber": "SIH26177",
+    "submittedIdeas": "500/500",
+    "theme": "Robotics and Drones",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "178",
+    "organization": "Qualcomm Inc",
+    "title": "A resilient, AI-powered environmental monitoring network that provides early detection, localized intelligence, and actionable alerts for floods, forest fires, pollution events, and other environmental hazards common in India, enabling authorities and communities to shift from reactive disaster response to proactive risk prevention.",
+    "category": "Hardware",
+    "psNumber": "SIH26178",
+    "submittedIdeas": "500/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "179",
+    "organization": "Qualcomm Inc",
+    "title": "To build an AI-powered retail intelligence platform that delivers real-time shopper analytics, automated inventory visibility, and proactive queue management through on-device AI,enabling retailers to reduce stock-outs, improve customer experience, optimize staffing, and increase operational efficiency while maintaining privacy and minimizing cloud dependency.",
+    "category": "Hardware",
+    "psNumber": "SIH26179",
+    "submittedIdeas": "223/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "180",
+    "organization": "Qualcomm Inc",
+    "title": "A field-deployable AI-powered Smart Farming Assistant that helps farmers detect crop diseases, pests, nutrient deficiencies, and irrigation needs at an early stage, while improving resilience against droughts, floods, heat waves, and other agricultural risks common in India. The solution should enable higher yields, lower input costs, more efficient water usage, and faster response to emerging threats through real-time on-device intelligence.",
+    "category": "Hardware",
+    "psNumber": "SIH26180",
+    "submittedIdeas": "500/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "181",
+    "organization": "Qualcomm Inc",
+    "title": "A secure, AI-powered Personal Health Companion that delivers real-time, privacy-preserving health monitoring and early warning capabilities, helping individuals recognize health risks before they become emergencies. The solution should improve resilience during heat waves, floods, pollution events, and other disasters common in India while enabling continuous health support through on-device intelligence.",
+    "category": "Hardware",
+    "psNumber": "SIH26181",
+    "submittedIdeas": "478/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "182",
+    "organization": "Ministry of Home Affairs",
+    "title": "Automated Attribution of Unknown Cryptocurrency Wallets to Nearest Virtual Asset Service Providers (VASPs) through Blockchain Intelligence APIs",
+    "category": "Software",
+    "psNumber": "SIH26182",
+    "submittedIdeas": "197/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "183",
+    "organization": "Ministry of Home Affairs",
+    "title": "Real-Time Identification of Fraud-Linked Cryptocurrency Exchanges from Victim-Reported Suspect Wallet Addresses through Automated Blockchain Analytics",
+    "category": "Software",
+    "psNumber": "SIH26183",
+    "submittedIdeas": "273/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "184",
+    "organization": "Ministry of Home Affairs",
+    "title": "Development of a Predictive Analytics Framework for Cybercrime Complaints to Forecast Likely Cash Withdrawal Locations in Advance, Enabling Generation of Actionable Intelligence for Timely and Proactive Cybercrime Intervention.",
+    "category": "Software",
+    "psNumber": "SIH26184",
+    "submittedIdeas": "365/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "185",
+    "organization": "Ministry of Home Affairs",
+    "title": "Helmet mounted conformal antenna for tactical communications in urban CQB environments.",
+    "category": "Hardware",
+    "psNumber": "SIH26185",
+    "submittedIdeas": "162/500",
+    "theme": "Robotics and Drones",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "186",
+    "organization": "Ministry of Home Affairs",
+    "title": "AI-Based Predictive Personnel Stress and Welfare Monitoring System for Uniformed Forces",
+    "category": "Software",
+    "psNumber": "SIH26186",
+    "submittedIdeas": "366/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "187",
+    "organization": "Ministry of Home Affairs",
+    "title": "AI-Based Intelligent Video Analytics Platform for Border Surveillance using existing CCTV Infrastructure.",
+    "category": "Software",
+    "psNumber": "SIH26187",
+    "submittedIdeas": "500/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "188",
+    "organization": "Ministry of Home Affairs",
+    "title": "Al-Based Fake Identity & Document Screening System",
+    "category": "Software",
+    "psNumber": "SIH26188",
+    "submittedIdeas": "500/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "189",
+    "organization": "Ministry of Home Affairs",
+    "title": "AI-Powered Criminal Network Analysis System",
+    "category": "Software",
+    "psNumber": "SIH26189",
+    "submittedIdeas": "500/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "190",
+    "organization": "Ministry of Home Affairs",
+    "title": "Secure Digital Document Management System for Legal and Investigation Documents",
+    "category": "Software",
+    "psNumber": "SIH26190",
+    "submittedIdeas": "500/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "191",
+    "organization": "Ministry of Home Affairs",
+    "title": "Intelligent Identification of Hazard-Based Red Zones, Carrying Capacity Assessment, and Immediate Relocation Needs for Vulnerable Habitations",
+    "category": "Software",
+    "psNumber": "SIH26191",
+    "submittedIdeas": "500/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "192",
+    "organization": "Ministry of Home Affairs",
+    "title": "Flash Flood Prediction System for Hilly Regions using Multi-Source Data Theme",
+    "category": "Software",
+    "psNumber": "SIH26192",
+    "submittedIdeas": "500/500",
+    "theme": "Disaster Management",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "193",
+    "organization": "AICTE",
+    "title": "Student Innovation-Developing solutions, keeping in mind the need to enhance the primary sector of India - Agriculture and to manage and process our agriculture produce.",
+    "category": "Software",
+    "psNumber": "SIH26193",
+    "submittedIdeas": "500/500",
+    "theme": "Agriculture, FoodTech & Rural Development",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "194",
+    "organization": "AICTE",
+    "title": "Student Innovation-Provide ideas in a decentralized and distributed ledger technology used to store digital information that powers cryptocurrencies and NFTs and can radically change multiple sectors.",
+    "category": "Software",
+    "psNumber": "SIH26194",
+    "submittedIdeas": "204/500",
+    "theme": "Blockchain & Cybersecurity",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "195",
+    "organization": "AICTE",
+    "title": "Student Innovation-Solutions could be in the form of waste segregation, disposal, and improve sanitization system.",
+    "category": "Software",
+    "psNumber": "SIH26195",
+    "submittedIdeas": "492/500",
+    "theme": "Clean & Green Technology",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "196",
+    "organization": "AICTE",
+    "title": "Student Innovation-Ideas that can boost fitness activities and assist in keeping fit.",
+    "category": "Software",
+    "psNumber": "SIH26196",
+    "submittedIdeas": "500/500",
+    "theme": "Fitness & Sports",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "197",
+    "organization": "AICTE",
+    "title": "Student Innovation-Ideas that showcase the rich cultural heritage and traditions of India.",
+    "category": "Software",
+    "psNumber": "SIH26197",
+    "submittedIdeas": "500/500",
+    "theme": "Heritage & Culture",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "198",
+    "organization": "AICTE",
+    "title": "Student Innovation-Cutting-edge technology in these sectors continues to be in demand. Recent shifts in healthcare trends, growing populations also present an array of opportunities for innovation.",
+    "category": "Software",
+    "psNumber": "SIH26198",
+    "submittedIdeas": "500/500",
+    "theme": "MedTech / BioTech / HealthTech",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "199",
+    "organization": "AICTE",
+    "title": "Student Innovation-Technology ideas in tertiary sectors like Hospitality, Financial Services, Entertainment and Retail.",
+    "category": "Software",
+    "psNumber": "SIH26199",
+    "submittedIdeas": "500/500",
+    "theme": "Miscellaneous",
+    "deadline": "5 October 2026"
+  },
+  {
+    "sno": "200",
+    "organization": "AICTE",
+    "title": "Student Innovation-Innovative ideas that help manage and generate renewable /sustainable sources more efficiently",
+    "category": "Software",
+    "psNumber": "SIH26200",
+    "submittedIdeas": "360/500",
+    "theme": "Renewable / Sustainable Energy",
+    "deadline": "5 October 2026"
+  }
+]
